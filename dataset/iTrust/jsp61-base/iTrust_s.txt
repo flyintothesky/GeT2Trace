@@ -1,0 +1,247 @@
+1	UC10E1	hcp type invalid mid
+2	UC10E2	patient hcp confirm select
+3	UC10S1	hcp mid patient hcp person health inform histor immun offic visit date diagnosi medic laboratori procedur famili histori mid patient mother father bmi hcp patient diagnosi code hcp height weight patient
+4	UC10S2	patient hcp height weight hcp measur heigh weight
+5	UC11E1	hcp invalid mid
+6	UC11E2	patient hcp confirm select
+7	UC11S1	hcp mid patient confirm select hcp offic visit hospit offic visit hcp mid maintain hcp medic ndc prescrib laboratori procedur loinc diagnos medic procedur cpt code immun cpt code hcp add patient referr event log
+8	UC11S2	hcp offic visit modifi delet offic visit date hospit note prescript laboratori procedur referr diagnosi procedur immun event log hcp offic visit record chang
+9	UC12	tester oper profil oper total transact transact log type user type patient lhcp uhcp admin tester
+10	UC13	patient dlhcp add delet patient person repres person mid
+11	UC13E1	hcp invalid mid
+12	UC15E1	administr code inform
+13	UC15S1	administr add updat immun hcp administr store cpt code cpt code set accur describ medic surgic diagnost servic design communic uniform inform medic servic procedur among physician coder patient accredit organ payer administr financi analyt purpos
+14	UC15S2	administr maintain diagnosi lhcp administr store code intern statist classif diseas relat health problem provid code classifi diseas wide varieti sign symptom abnorm find complaint social circumst extern caus injuri diseas classif diseas function disabl diagnosi classif diagnosi chronic long term short term diagnosi
+15	UC15S3	administr add updat drug hcp administr store nd code univers product identifi unit state drug intend human nation drug code directori
+16	UC15S4	administr add updat physic servic laboratori procedur hcp administr store loinc code logic observ identifi name code loinc databas univers standard identifi medic laboratori observ loinc medic informat
+17	UC16	person health record lhcp chronic diseas patient risk factor diseas risk factor chronic diseas diabet heart diseas
+18	UC16E1	lhcp patient precondit appli adult test child diabet lhcp
+19	UC17S1	aliv patient offic visit diagnos diabet mellitus diagnos icd code asthma diagnos icd code diseas diagnos icd code
+20	UC17S2	aliv patient year old flu shot cpt cod month last calendar year current calendar year retriev time
+21	UC17S3	aliv patient age immun immun schedul patien immun schedul
+22	UC18E1	administr hospit id
+23	UC18E2	administr hospit name
+24	UC18S1	administr store hospit id hospit name hospit
+25	UC18S2	administr add hospit modifi hospit name administr delet modifi hospit id
+26	UC19E1	lhcp mid
+27	UC19E2	patient lhcp confirm select
+28	UC19S1	user patient person health repres view prescript prescript user person health repres patient prescript sort start date
+29	UC19S2	lhcp patient request report lhcp view prescript patient sort start date
+30	UC19S3	prescript report patient name prescript medic date prescrib start date end date prescript name doctor prescrib medic
+31	UC1E1	system prompt enter editor correct format data field data field match data format patient
+32	UC1E2	enter editor name user determin invalid right person
+33	UC1S1	hcp patient new user name email patient mid secret key password user user reset password hcp edit patient data format patient mid patient mid number patient add edit hcp enter edit view patient secur question password
+34	UC1S2	hcp deceas date option diagnosi code caus death
+35	UC21E1	lhcp mid
+36	UC21E2	patient lhcp er confirm select
+37	UC21S1	lhcp er mid
+38	UC22E1	user inform
+39	UC22E2	comment empti text comment read comment link
+40	UC22S1	administratoradd appoint type modifi type name exist entri administr delet exist modifi appoint type name
+41	UC22S2	lhcp schedul appoint patient lhcp patient mid appoint exist appoint type appoint date start time specif date date format select date calendar current month comment
+42	UC22S3	user lhcp patient view upcom appoint appoint appoint date start time user upcom appoint appoint type appoint date start time durat name patient lhcp appoint date start time upcom conflict appoint highlight view calendar user select appoint read comment read comment link appoint comment appoint
+43	UC23E1	lhcp mid
+44	UC23E2	patient lhcp confirm select
+45	UC23S1	lhcp patient mid confirm
+46	UC23S3	lhcp view patient report patient patient demograph inform address phone histori person health record diagnosi design hcp mid name allergi procedur medic offic visit know relat mid name peopl person repres mid name peopl person repres
+47	UC23S4	lhcp view request report status inform request
+48	UC24	patient person health repres answer question offic visit minut wait wait room minut wait examin room satisfi offic visit satisfi treatment inform receiv answer survey store
+49	UC25	user view physician satisfact survey result user zip code hospit code physician type general surgeon heart specialist pediatrician patient physician type zip code name address averag number minut patient wait wait room averag number minut patient wait examin room prior physician averag offic visit satisfact averag satisfact treatment inform percentag offic visit satisfact inform avail
+50	UC25E1	zip code user
+51	UC26E1	laboratori procedur code laboratori procedur code hcp procedur code
+52	UC26E2	lt lt hcp lt
+53	UC26S1	hcp creat lab procedur offic visit hcp select procedur code prioriti lt hcp save lab procedur cancel lab procedur creation status lab procedur mark transit
+54	UC26S2	hcp view laboratori procedur offic visit hcp patient name laboratori procedur code current laboratori procedur status timestamp laboratori technician name
+55	UC26S3	hcp reassign creat laboratori procedur laboratori technician laboratori procedur test state hcp laboratori technician laboratori technician laboratori technician laboratori procedur prioriti queue group prioriti hcp confirm reassign cancel reassign
+56	UC26S4	hcp remov creat laboratori procedur offic visit hcp remov laboratori procedur status transit receiv hcp confirm remov laboratori procedur
+57	UC27S1	user chang password email inform password chang send user mid password
+58	UC27S2	status laboratori procedur updat patient notifi inform loinc updat status
+59	UC28	lhcp view patient offic visit patient name view phr address last offic visit sort last offic visit
+60	UC29	patient diagnos lhcps patient diagnosi diagnos sort diagnosi date patient diagnosi lhcps diagnosi patient lhcp diagnosi patient offic visit lhcp inform lhcp patient lhcp diagnosi patient offic visit prescript lhcp diagnosi laboratori procedur hcp diagnosi lchp averag visit satisfact lhcp averag treatment satisfact
+61	UC2E2	enter editor user determin invalid right person
+62	UC2S1	administr lhcp er pha user name email secret key user reset password administr specifi new lhcp general physician heart surgeon ob gyn pediatrician surgeon new lt blood tissu general personnel edit data format mid street address administr assign lhcp hospit administr choos hospit hospit id lhcp store medic care personnel affili databas administr assign lt hospit administr choos hospit hospit hospit id number lt store medic care personnel affili databas
+63	UC2S2	lhcp uap user data format
+64	UC30E1	hcp invalid mid
+65	UC30E2	patient patient hcp confirm select
+66	UC30S1	patient person repres patient send messag lhcp patient repres dlhcp patient repres dlhcp type subject messag send messag subject name recipien timestamp patient repres messag messag subject sender timestamp email send lhcp user messag arriv messag send patient person repres
+67	UC30S2	lhcp send messag patient repres lhcp patient repres mid lhcp subject messag send messag subject recipi timestamp messag subject sender timestamp patient repres messag email send patient repres
+68	UC30S3	patient patient repres repli messag patient repres view messag patient repres messag repli repli messag patient repres messag send send messag subject recipi timestamp email send patient repres
+69	UC30S4	lhcp repli messag lhcp view messag lhcp messag repli repli messag text lhcp enter messag send send messag subject recipi timestamp email send patient repres
+70	UC30S5	patient patient repres lhcp messag user messag messag subject sender recipi timestamp messag messag subject sender recipi timestamp email send patient repres messag
+71	UC30S6	user patient patient repres lhcp sort messag messag inbox sender last name timestamp ascend descend order timestamp descend order user sort messag messag outbox recipi last name timestamp ascend descend order user sort sender recipi timestamp order ascend descend
+72	UC30S7	user lhcp patient repres modifi messag filter modifi filter criterion sender sender name subject subject word subject messag bodi subject messag bodi time stamp start date end date date format calendar current month filter filter criterion user filter criterion user modifi criteria user filter filter criterion messag filter criterion modifi filter user filter
+73	UC31S1	expir prescript report patient name expir prescript medic date prescrib offic visit start date end date prescript lhcp prescrib medic expir prescript expir prescript
+74	UC31S2	patient lhcp expir prescript contact inform first name last name lhcp type street address street address citi state zip code phone email
+75	UC32E1	patient satisfi condit empti
+76	UC32S1	chronic patient aliv patient diagnos diabet mellitus asthma diseas
+77	UC32S2	patient hcp name patient patient name first name last name phone number email address sort alphabet patient last name first name chronic patient
+78	UC33E1	receiv hcp send hcp confirm select
+79	UC33E2	patient receiv hcp referr note referr prioriti invalid hcp enter inform
+80	UC33S1	hcp patient receiv hcp referr patient offic visit send hcp receiv hcp hcp mid confirm select search hcp name send hcp referr send hcp prioriti referr hcp send referr cancel referr edit referr send referr patient send hcp receiv hcp receiv referr inform send hcp name specialti receiv hcp name specialti patient name referr note referr timestamp send receiv hcp messag referr prioriti
+81	UC33S2	hcp receiv referr receiv hcp referr sort prioriti receiv hcp referr name specialti send hcp patient name referr note referr prioriti offic visit date offic visit time referr creat
+82	UC33S3	send hcp view send patient referr hcp sort referr patient receiv hcp time prioriti hcp referr detail referr patient receiv hcp specialti time prioriti offic visit date note
+83	UC34E1	patient chosen patient hcp confirm select patient
+84	UC34E2	patient uap person repres enter systol blood pressur outsid rang diastol blood pressur outsid rang notifi error prompt tri
+85	UC34E3	patient uap person repres enter glucos level outsid rang notifi error
+86	UC34E4	patient uap person repres enter data day addit data enter
+87	UC34S1	lhcp uap add delet patient monitor list patient add list lhcp uap patient mid name lhcp delet patient monitor list lhcp patient mid lhcp name patient confirm add delet patient monitor list lhcp edit type remot monitor inform blood pressur glucos level height weight patient type inform monitor
+88	UC34S2	patient physiolog data type monitor report physiolog data report blood pressur systol diastol glucos level input data timestamp status report save
+89	UC34S3	lhcp physiolog data monitor detail lhcp patient physiolog data type monitor blood pressur glucos level record timestamp report data patient uap name person repres name patient inform highlight patient blood pressur glucos level highlight blood pressur systol diastol glucos lhcp addit inform patient
+90	UC34S4	lhcp addit inform patient lhcp date rang date rang select lhcp patient name patient phone number person repres name phone number blood pressur glucos level height weight report data patient uap name person repres name date rang
+91	UC34S5	uap report physiolog measur patient physiolog data type monitor report measur patient enter data report blood pressur systol diastol glucos level patient timestamp status report case manag mid save
+92	UC34S6	patient report physiolog measur physiolog data type monitor patient repres patient physiolog data type monitor report measur patient enter data report blood pressur systol diastol glucos level patient input data timestamp status report patient repres mid save
+93	UC35S1	patient prescript drug prescrib last month patient drug report advers event patient describ symptom advers event save inform email send lhcp prescrib medic patient name mid drug symptom
+94	UC35S2	patient immun administ last month patient immun report advers event patient describ symptom advers event save inform email send lhcp administ immun patient name mid drug symptom
+95	UC36S1	pha prescript drug advers event remov sort nd code pha detail report pha send email messag advers event report inform report pha remov advers event report communic report report appear bogus
+96	UC36S2	pha immun advers event remov sort cpt code pha detail report pha send email messag advers event report inform report pha remov advers event report communic report report appear bogus
+97	UC36S3	advers event report remov messag remov send advers event report lhcp report lhcp prescrib drug administ immun
+98	UC37S1	drug prescrib check patient drug allergi hcp notifi drug allergi
+99	UC37S2	drug prescrib check interact drug current patient hcp notifi interact
+100	UC37S3	hcp select reason patient send email hcp prescrib medic allerg interact drug
+101	UC38S1	administ nd code administr drug record interact drug drug descript interact
+102	UC38S2	administr drug drug interact drug administr drug delet interact drug
+103	UC3E1	user time fail user id session log ip address
+104	UC3E2	patient secur question answer user random password creation account
+105	UC3S1	secur question answer set secur question answer
+106	UC3S2	answer secur question correct user chang password email sent
+107	UC3S3	session termin inact administr set length time author disabl inact exceed length
+108	UC3S4	lhcp laboratori result laboratori procedur offic visit upcom appoint reject accept comprehens report
+109	UC3S5	patient upcom appoint
+110	UC40S1	lhcp patient appoint current month calendar current month appoint current month select appoint calendar appoint detail
+111	UC40S2	patient appoint current month offic visit date prescript date laboratori procedur date current month calendar current month appoint calendar appoint calendar appoint detail calendar date offic visit diagnos code offic visit offic visit calendar visit detail calendar prescript date date offic visit medic prescrib medic prescrib ndc prescript prescript calendar prescript detail calendar date laboratori procedur last status updat date loinc code laboratori procedur laboratori procedur calendar laboratori procedur detail
+112	UC40S3	calendar date appoint appoint name appoint conflict appoint highlight bold conflict appoint overlap appoint durat least appoint
+113	UC40S4	appoint calendar detail appoint name appoint detail appoint appoint type appoint date start time comment name patient lhcp
+114	UC40S5	offic visit calendar detail code diagnos visit detail visit date offic visit note text diagnos code medic procedur perform cpt code laboratori procedur order loinc code medic prescrib ndc immun cpt code name doctor prescrib medic
+115	UC40S6	prescript calendar detail medic prescript detail prescript medic prescrib ndc date prescrib start date end date prescript name doctor prescrib medic
+116	UC40S7	laboratori procedur calendar detail loinc code laboratori procedur detail laboratori procedur laboratori procedur code status commentari result andoffic visit date laboratori procedur order
+117	UC4E1	patient hcp correct format field data field match data format
+118	UC4E2	placehold imag patient photograph
+119	UC4S1	patient person repres demograph inform secur question answer answer secur question answer appear answer confirm
+120	UC4S2	hcp mid patient demograph inform patient secur question password
+121	UC4S3	personnel edit demograph inform
+122	UC4S4	hcp photo patient demograph record
+123	UC5S1	login ip address transact type timestamp record
+124	UC5S2	creat view modifi delet inform record mid log secondari mid inform access transact type action timestamp
+125	UC6S1	hcp name specialti address offic visit hcp hcp patient sort date offic visit
+126	UC6S2	patient design undesign hcp hcp
+127	UC6S3	patient last name specialti patient zip code name specialti hcp name specialti address
+128	UC8S1	patient sort date
+129	UC8S2	patient view sort role patient person health repres lhcp uap emerg respond role type
+130	UC9S1	patient person health repres patient person health inform histor immun offic visit date diagnos medic laboratori procedur record record person repres patient person health repres offic visit satisfact survey offic visit patient survey offic visit survey person health repres survey view survey
+131	UC9S2	patient person health repres health histori parent diagnos diagnosi high blood pressur systol blood pressur diastol blood pressur high cholesterol hdl cholesterol diabet diagnos cancer diagnos heart diseas diagnos smoke caus death famili member deceas
+88	addTelemedicineData	report status patient id patient mid add remot monitor data inform ad systol blood pressur diastol blood pressur glucos level repres report patient repres patient
+92	addTelemedicineData	report status patient id patient mid add remot monitor data inform ad systol blood pressur diastol blood pressur glucos level repres report patient repres patient
+62	auth_admin_addHCP	add hcp new hcp ad new hcp inform mid temporari password inform personnel inform name new hcp email address user email address hospit email address email recov password uap inform first name last name email add personnel
+13	auth_admin_editCPTProcedureCodes	maintain cpt code view cpt procedur code updat cpt procedur code code descript immun cpt procedur code code descript immun
+14	auth_admin_editICDCodes	maintain icd code classif updat icd code list code chronic descript current icd code code chronic descript
+16	auth_admin_editLOINCCodes	maintain loinc code view current loinc code updat loinc code codecompon kind properti time aspect system scale type method type updat origin inform chang current loinc code code compon kind properti time aspect scale type method type
+101	auth_admin_editNDCInteractions	edit nd code interact nd code interact drug drug descript add interact
+15	auth_admin_editNDCodes	maintain nd code updat nd code updat nd code code descript interact descript current nd code code descript edit interact
+102	auth_admin_editNDCodes	maintain nd code updat nd code updat nd code code descript interact descript current nd code code descript edit interact
+24	auth_admin_hospitalListing	maintain hospit assign hospit id hospit name current hospit hospit id hospit name
+25	auth_admin_hospitalListing	maintain hospit assign hospit id hospit name current hospit hospit id hospit name
+107	auth_admin_sessionTimeout	chang session timeout session timeout chang chang chang timeout minut session timeout interv time account inact
+120	auth_getPatientID	select patient patient id mid first name last name user search
+45	auth_getPatientID	select patient patient id mid first name last name user search
+44	auth_getPatientID	select patient patient id mid first name last name user search
+54	auth_getPatientID	select patient patient id mid first name last name user search
+55	auth_getPatientID	select patient patient id mid first name last name user search
+51	auth_getPatientID	select patient patient id mid first name last name user search
+52	auth_getPatientID	select patient patient id mid first name last name user search
+67	auth_getPatientID	select patient patient id mid first name last name user search
+65	auth_getPatientID	select patient patient id mid first name last name user search
+87	auth_getPatientID	select patient patient id mid first name last name user search
+83	auth_getPatientID	select patient patient id mid first name last name user search
+63	auth_hcp_addUAP	add uap new uap ad new uap inform mid temporari password inform personnel inform name new uap email address user email address hospit email address email recov password uap inform first name last name email add personnel
+80	auth_hcp_hcpConsultation	hcp consult send consult view pend consult send consult select patient select hcp referr manag referr sent patient view pend consult outgo consult status patient send doctor receiv doctor edit no outgo consult request incom consult status patient send doctor receiv doctor edit incom consult request updat consult form patient send hcp receiv hcp referr detail consult detail referr detail consult detail status pend finish declin updat consult updat patient send hcp receiv hcp referr detail consult detail referr updat consult form referr patient hcp detail consult request send referr patient hcp referr sent
+81	auth_hcp_hcpConsultation	hcp consult send consult view pend consult send consult select patient select hcp referr manag referr sent patient view pend consult outgo consult status patient send doctor receiv doctor edit no outgo consult request incom consult status patient send doctor receiv doctor edit incom consult request updat consult form patient send hcp receiv hcp referr detail consult detail referr detail consult detail status pend finish declin updat consult updat patient send hcp receiv hcp referr detail consult detail referr updat consult form referr patient hcp detail consult request send referr patient hcp referr sent
+78	auth_hcp_hcpConsultation	hcp consult send consult view pend consult send consult select patient select hcp referr manag referr sent patient view pend consult outgo consult status patient send doctor receiv doctor edit no outgo consult request incom consult status patient send doctor receiv doctor edit incom consult request updat consult form patient send hcp receiv hcp referr detail consult detail referr detail consult detail status pend finish declin updat consult updat patient send hcp receiv hcp referr detail consult detail referr updat consult form referr patient hcp detail consult request send referr patient hcp referr sent
+79	auth_hcp_hcpConsultation	hcp consult send consult view pend consult send consult select patient select hcp referr manag referr sent patient view pend consult outgo consult status patient send doctor receiv doctor edit no outgo consult request incom consult status patient send doctor receiv doctor edit incom consult request updat consult form patient send hcp receiv hcp referr detail consult detail referr detail consult detail status pend finish declin updat consult updat patient send hcp receiv hcp referr detail consult detail referr updat consult form referr patient hcp detail consult request send referr patient hcp referr sent
+108	auth_hcp_home	hcp home announc date calendar date notif comprehens report histori report request laboratori procedur last month view laboratori procedur result recent laboratori procedur
+54	auth_hcp_LabProcHCP	view laboratori procedur patient id lab procedur patient lab code right status commentari result officevisitid updat date edit offic visit chang privaci edit offic visi allow disallow view updat
+69	auth_hcp_reply	repli send messag repli messag subject messag sendmessag
+67	auth_hcp_sendMessage	send messag send messag subject messag send messag
+33	auth_hcp_uap_addPatient	add patient new patient ad new patient inform mid temporari password inform patient inform name new patient email address user email address hospit email address email recov password patient inform first name last name email add patient
+17	auth_hcp_uap_chronicDiseaseRisks	risk factor chronic diseas patient id diseas risk factor
+3	auth_hcp_uap_editBasicHealth	edit basic health record patient id basic health histori height weight smoke blood pressur hdl ldl triglycerid total cholestero last record personnel record inform height weight smoker blood pressur cholesterol hdl ldl tri add record
+7	auth_hcp_uap_editOfficeVisit	document offic visit offic visit patient id date visit hospit note prescript medic dosag date instruct no prescript record laboratori procedur loinc code status commentari result updat date no laboratori procedur record diagnos icd code descript diagnos record procedur cpt code descript no procedur record immun cpt code descript no immun record
+8	auth_hcp_uap_editOfficeVisit	document offic visit offic visit patient id date visit hospit note prescript medic dosag date instruct no prescript record laboratori procedur loinc code status commentari result updat date no laboratori procedur record diagnos icd code descript diagnos record procedur cpt code descript no procedur record immun cpt code descript no immun record
+98	auth_hcp_uap_editOfficeVisit	document offic visit offic visit patient id date visit hospit note prescript medic dosag date instruct no prescript record laboratori procedur loinc code status commentari result updat date no laboratori procedur record diagnos icd code descript diagnos record procedur cpt code descript no procedur record immun cpt code descript no immun record
+99	auth_hcp_uap_editOfficeVisit	document offic visit offic visit patient id date visit hospit note prescript medic dosag date instruct no prescript record laboratori procedur loinc code status commentari result updat date no laboratori procedur record diagnos icd code descript diagnos record procedur cpt code descript no procedur record immun cpt code descript no immun record
+29	auth_hcp_uap_getPrescriptionReport	prescript report prescript report view prescript record patient prescript patient nd code descript durat prescrib hcp start date end date
+30	auth_hcp_uap_getPrescriptionReport	prescript report prescript report view prescript record patient prescript patient nd code descript durat prescrib hcp start date end date
+55	auth_hcp_uap_updateLabProc	updat laboratori procedur inform updat laboratori procedur patient mid lab code right status commentari result officevisitid updat date loinc updat inform status commentari result
+58	auth_hcp_uap_updateLabProc	updat laboratori procedur inform updat laboratori procedur patient mid lab code right status commentari result officevisitid updat date loinc updat inform status commentari result
+47	auth_hcp_uap_viewMyReportRequests	view report request viewmyreportrequest report request id patient request date view date status add report request
+59	auth_hcp_uap_viewPatientOfficeVisitHistory	view patient view patient offic visit histori past patient patient address last visit
+46	auth_hcp_uap_viewReport	comprehens patient report comprehens patient report patient inform name address phone email insur inform name id address phone health record height weight smoke blood pressur hdl ldl triglycerid total cholesterol last record personnel diagnos visit id icd code descript design hcp hcp name allergi allergi descript procedur visit id cpt code descript prescript visit id nd code start date end date dosag instruct offic visit visit date hcp hospit id note known relat name relat patient repres patient patient repres patient
+69	auth_hcp_viewMyMessages	view messag sender messag receiv repli no messag
+70	auth_hcp_viewMyMessages	view messag sender messag receiv repli no messag
+77	auth_hcp_viewPrescriptionRenewalNeeds	patient potenti prescript renew need no patient renew need patient name phone number email address
+75	auth_hcp_viewPrescriptionRenewalNeeds	patient potenti prescript renew need no patient renew need patient name phone number email address
+19	auth_hcp_visitReminders	visit remind patient need visit remind type patient inform name phone number reason
+19	auth_hcp_visitReminders	visit remind patient need visit remind type patient inform name phone number reason
+19	auth_hcp_visitReminders	visit remind patient need visit remind type patient inform name phone number reason
+119	auth_patient_editMyDemographics	edit patient secur question answer edit demograph inform updat
+4	auth_patient_home	patient home view record patient laboratori procedur announc offic visit survey report histori laboratori procedur last month offic visit result laboratori procedur repres patient
+56	auth_patient_home	patient home view record patient laboratori procedur announc offic visit survey report histori laboratori procedur last month offic visit result laboratori procedur repres patient
+60	auth_patient_myDiagnoses	my diagnosi diagnos diagnosi hcp diagnosi hcp number patient prescript laboratori procedur averag offic visit satisfact averag treatment satisfact
+93	auth_patient_reportAdverseEvent	report advers event hcp mid descript prescrib send mail add report report advers event
+94	auth_patient_reportAdverseEvent	report advers event hcp mid descript prescrib send mail add report report advers event
+66	auth_patient_sendMessage	send messag send messag dlhcp messag bodi subject send messag send messag dlhcp represente dlhcps patient repres dlhcps subject send messag
+48	auth_patient_survey	patient survey patient survey offic visit wait visit wait room minut examin room minut satisfi offic visit satisfi treatment inform receiv
+128	auth_patient_viewAccessLog	view access log date accessor role descript sort date role
+129	auth_patient_viewAccessLog	view access log date accessor role descript sort date role
+73	auth_patient_viewExpiredPrescriptionRecords	expir prescript report patient view expir prescript nd code descript durat prescrib hcp
+74	auth_patient_viewExpiredPrescriptionRecords	expir prescript report patient view expir prescript nd code descript durat prescrib hcp
+74	auth_patient_viewLHCP	lchp inform specialti address citi state zip phone email
+68	auth_patient_viewMyMessages	view messag messag sender messag receiv repli no messag
+70	auth_patient_viewMyMessages	view messag messag sender messag receiv repli no messag
+70	auth_patient_viewMyMessages	view messag messag sender messag receiv repli no messag
+130	auth_patient_viewMyRecords	view record view represente record patient inform name address phone email insur inform name address phone offic visit survey visit survey prescript famili medic histori name relat high blood pressur high cholesterol diabet cancer heart diseas smoker caus death allergi allergi descript first found allergi record patient first name repres basic health histori height weight smoke blood pressur hdl ldl triglycerid total cholesterol last record personnel lab procedur patient lab code status result offic visit id commentari updat date immun cpt code descript date receiv advers event
+53	auth_patient_viewMyRecords	view record view represente record patient inform name address phone email insur inform name address phone offic visit survey visit survey prescript famili medic histori name relat high blood pressur high cholesterol diabet cancer heart diseas smoker caus death allergi allergi descript first found allergi record patient first name repres basic health histori height weight smoke blood pressur hdl ldl triglycerid total cholesterol last record personnel lab procedur patient lab code status result offic visit id commentari updat date immun cpt code descript date receiv advers event
+94	auth_patient_viewMyRecords	view record view represente record patient inform name address phone email insur inform name address phone offic visit survey visit survey prescript famili medic histori name relat high blood pressur high cholesterol diabet cancer heart diseas smoker caus death allergi allergi descript first found allergi record patient first name repres basic health histori height weight smoke blood pressur hdl ldl triglycerid total cholesterol last record personnel lab procedur patient lab code status result offic visit id commentari updat date immun cpt code descript date receiv advers event
+28	auth_patient_viewPrescriptionRecords	prescript report patien view prescript record view prescript view prescript prescript patient nd code descript durat prescrib hcp report advers event no prescript nd code descript durat prescrib hcp report advers event
+30	auth_patient_viewPrescriptionRecords	prescript report patien view prescript record view prescript view prescript prescript patient nd code descript durat prescrib hcp report advers event no prescript nd code descript durat prescrib hcp report advers event
+93	auth_patient_viewPrescriptionRecords	prescript report patien view prescript record view prescript view prescript prescript patient nd code descript durat prescrib hcp report advers event no prescript nd code descript durat prescrib hcp report advers event
+125	auth_patient_viewVisitedHCPs	patient hcp name specialti address date offic visit design hcp updat design hcp hcp name specialti address design hcp updat design hcp search hcp last name specialti zip code
+126	auth_patient_viewVisitedHCPs	patient hcp name specialti address date offic visit design hcp updat design hcp hcp name specialti address design hcp updat design hcp search hcp last name specialti zip code
+127	auth_patient_viewVisitedHCPs	patient hcp name specialti address date offic visit design hcp updat design hcp hcp name specialti address design hcp updat design hcp search hcp last name specialti zip code
+95	auth_pha_adverseEventDetails	advers event detail monitor advers event report remov request sent report prescript immun date descript remov event request inform
+96	auth_pha_adverseEventDetails	advers event detail monitor advers event report remov request sent report prescript immun date descript remov event request inform
+97	auth_pha_adverseEventDetails	advers event detail monitor advers event report remov request sent report prescript immun date descript remov event request inform
+95	auth_pha_monitorAdverseEvents	monitor advers event report date detail report month advers event report patient id start date end date prescript immun
+96	auth_pha_monitorAdverseEvents	monitor advers event report date detail report month advers event report patient id start date end date prescript immun
+49	auth_surveyResults	survey result search hcp survey result data zip code hospit id allow zip code hospit id this search allow search hcp base zip code hospit id search must enter either zip code hospit id note search zip code return hcps zip code match first digit zip code hospit id specialti survey result hcps search criterion chang search criterion search lhcp search result doctor name address address citi state zip specialti hospit wait room minut exam room minut visi satisfact treatment satisfact percent result search result show averag hcp includ number minut patient typic wait wait room averag number minut patient wait examin room prior physician averag offic visit satisfact averag satisfact treatment inform percent offic visit satisfact inform avail
+50	auth_surveyResults	survey result search hcp survey result data zip code hospit id allow zip code hospit id this search allow search hcp base zip code hospit id search must enter either zip code hospit id note search zip code return hcps zip code match first digit zip code hospit id specialti survey result hcps search criterion chang search criterion search lhcp search result doctor name address address citi state zip specialti hospit wait room minut exam room minut visi satisfact treatment satisfact percent result search result show averag hcp includ number minut patient typic wait wait room averag number minut patient wait examin room prior physician averag offic visit satisfact averag satisfact treatment inform percent offic visit satisfact inform avail
+9	auth_tester_home	tester transactiontyp type oper profil oper total patient personnel total
+87	editPatientList	edit patient list patient id edit monitor list add remov patient name
+37	emergencyReport	er report mid name age gender emerg contact allergi no allergi record diagnos no critic diagnosi record prescript no current prescript record
+89	monitorPatients	monitor patient patient data patient date systol blood pressur diastol blood pressur glucos level report
+91	uap_addTelemedicineData	report status inform ad systol blood pressur diastol blood pressur glucos level
+91	uap_getPatientMonitorList	view monitor patient view remot monitor patient patient mid
+1	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+2	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+5	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+6	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+11	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+26	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+27	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+35	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+36	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+45	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+43	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+44	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+54	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+55	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+51	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+52	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+67	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+64	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+65	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+87	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+83	util_getUser	find user user search found user user name confirm user select user correct user incorrect enter user id search user id mid
+105	util_resetPassword	reset password reset password role mid role patient hcp uap er pha mid answer new password confirm user set secur question answer
+104	util_resetPassword	reset password reset password role mid role patient hcp uap er pha mid answer new password confirm user set secur question answer
+57	util_resetPassword	reset password reset password role mid role patient hcp uap er pha mid answer new password confirm user set secur question answer
+90	viewAdditionalInfo	view addit inform patient detail name phone patient repres name phone patient monitor statist date systol blood pressur diastol blood pressur glucos level report start date end date sort date

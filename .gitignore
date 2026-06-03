@@ -1,0 +1,10 @@
+# IDE
+.settings/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
